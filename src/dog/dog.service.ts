@@ -1,4 +1,5 @@
 import { Injectable } from '@nestjs/common';
+//Dog schema model boladi
 
 @Injectable()
 export class DogService {
@@ -8,5 +9,9 @@ export class DogService {
 
   public introduce(): string {
     return 'My name is REX';
+  }
+
+  public modifyDetail(): string {
+    return 'modifyDetail modifyDetail modifyDetail modifyDetail';
   }
 }
